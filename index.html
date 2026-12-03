@@ -1,0 +1,167 @@
+<!-- 24CS102 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diya | Portfolio</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap');
+:root{--bg:#9e91e7;--ink:#1b1b3a;--muted:#5d5d7a;--accent:#5b3df5;--soft:#e4e0fb;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Space Grotesk',Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;padding:18px 6vw;border-bottom:2px solid var(--ink)}
+.logo{font-weight:700;font-size:1.3rem}
+nav a{color:var(--ink);text-decoration:none;font-weight:500;margin-left:22px;padding:4px 0;border-bottom:3px solid transparent}
+nav a:hover,nav a.on{border-bottom-color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+main{padding:0 6vw}
+.view{display:none}
+.view.show{display:block}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center;padding:70px 0}
+.hero h1{font-size:clamp(3rem,9vw,6.5rem);line-height:.95;margin:0 0 20px;letter-spacing:-2px}
+.hero p{font-size:1.2rem;color:var(--muted);max-width:46ch}
+.btn{display:inline-block;background:var(--accent);color:var(--white);padding:12px 26px;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);font-family:inherit;font-weight:700;font-size:1rem;text-decoration:none;cursor:pointer;margin-right:10px}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.btn.alt{background:var(--white);color:var(--ink)}
+.code{background:var(--ink);color:#d9d4ff;border-radius:10px;box-shadow:8px 8px 0 var(--accent);overflow:hidden;font-family:Consolas,monospace;font-size:.95rem}
+.code .bar{background:#2c2c55;padding:8px 14px;color:#a9a3e6;font-size:.8rem}
+.code pre{margin:0;padding:18px;overflow-x:auto}
+.k{color:#ff8fa3}.s{color:#9be9a8}.c{color:#7f7cb0}
+h2{font-size:2rem;margin:0 0 20px;letter-spacing:-.5px}
+section{padding:40px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:var(--white);border:2px solid var(--ink);padding:20px}
+.card h3{margin:0 0 6px}
+.card p{margin:0;color:var(--muted)}
+.tag{display:inline-block;background:var(--soft);padding:2px 10px;font-size:.85rem;font-weight:500;margin:0 6px 6px 0}
+.timeline{border-left:4px solid var(--accent);margin:0;padding:0 0 0 24px;list-style:none}
+.timeline li{margin-bottom:22px}
+.timeline b{display:block;font-size:1.1rem}
+.page{max-width:720px;padding:60px 0 20px}
+.page h1{font-size:clamp(2.4rem,7vw,4rem);line-height:1;letter-spacing:-1px;margin:0 0 20px}
+form{background:var(--white);border:2px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:26px;max-width:720px;margin-bottom:60px}
+label{font-weight:700;display:block;margin-bottom:4px}
+input,textarea{width:100%;padding:10px;margin-bottom:16px;border:2px solid var(--ink);font:inherit;background:var(--bg)}
+#ok{color:#16803c;font-weight:700;margin:14px 0 0}
+footer{padding:26px 6vw;border-top:2px solid var(--ink);color:var(--muted)}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:40px 0}nav a{margin:0 16px 0 0}}
+</style>
+</head>
+<body>
+
+<header>
+  <span class="logo">Diya.</span>
+  <nav>
+    <a href="#home" class="on">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <div class="view show" id="home">
+    <div class="hero">
+      <div>
+        <h1>Hi, I'm Diya.</h1>
+        <p>I'm a Computer Systems student who builds web pages, forms and small database apps. This site shows what I have learned so far.</p>
+        <a class="btn" href="#about">About me</a><a class="btn alt" href="#contact">Send a message</a>
+      </div>
+      <div class="code">
+        <div class="bar">diya.js</div>
+<pre><span class="k">const</span> diya = {
+  roll: <span class="s">"24CS102"</span>,
+  study: <span class="s">"Computer Systems"</span>,
+  skills: [<span class="s">"HTML"</span>, <span class="s">"CSS"</span>, <span class="s">"JavaScript"</span>,
+           <span class="s">"PHP"</span>, <span class="s">"MySQL"</span>],
+  status: <span class="s">"learning every week"</span>
+};
+<span class="c">// live on Vercel</span></pre>
+      </div>
+    </div>
+    <section>
+      <h2>What I can build</h2>
+      <div class="grid">
+        <div class="card"><h3>Web pages</h3><p>Forms, tables and styled pages with HTML and CSS.</p></div>
+        <div class="card"><h3>Interactive pages</h3><p>A calculator, an age finder and form checks in JavaScript.</p></div>
+        <div class="card"><h3>PHP and MySQL</h3><p>Login forms, a registration page and a full add, edit and delete app.</p></div>
+      </div>
+    </section>
+    <section>
+      <h2>Tools I use</h2>
+      <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">XAMPP</span><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Vercel</span>
+    </section>
+  </div>
+
+  <div class="view" id="about">
+    <div class="page">
+      <h1>About me</h1>
+      <p>I am Diya, a Computer Systems student . I enjoy turning an idea into a working page, and checking it in the browser until it behaves.</p>
+    </div>
+    <section>
+      <h2>My web engineering journey</h2>
+      <ol class="timeline">
+        <li><b>HTML and CSS</b>Built styled forms and a zebra striped table.</li>
+        <li><b>JavaScript</b>Made a calculator, an age calculator and form validation.</li>
+        <li><b>PHP</b>Wrote login pages, tables and loops on a local server.</li>
+        <li><b>Databases</b>Stored, searched, edited and deleted student records with MySQL.</li>
+        <li><b>Hosting</b>Pushed this website to GitHub and published it with Vercel.</li>
+      </ol>
+    </section>
+  </div>
+
+  <div class="view" id="contact">
+    <div class="page">
+      <h1>Contact me</h1>
+      <p>Write your message below. All three fields are required.</p>
+    </div>
+    <form id="f">
+      <label for="n">Name</label>
+      <input id="n" type="text" placeholder="Your name" required>
+      <label for="e">Email</label>
+      <input id="e" type="email" placeholder="you@example.com" required>
+      <label for="m">Message</label>
+      <textarea id="m" rows="5" placeholder="Write here" required></textarea>
+      <button class="btn" type="submit">Send message</button>
+      <p id="ok" role="status"></p>
+    </form>
+  </div>
+
+</main>
+
+
+<script>
+function showPage() {
+  var id = location.hash.replace("#", "");
+  if (id != "about" && id != "contact") { id = "home"; }
+
+  var views = document.querySelectorAll(".view");
+  for (var i = 0; i < views.length; i++) {
+    views[i].classList.remove("show");
+  }
+  document.getElementById(id).classList.add("show");
+
+  var links = document.querySelectorAll("nav a");
+  for (var j = 0; j < links.length; j++) {
+    links[j].classList.remove("on");
+    if (links[j].getAttribute("href") == "#" + id) {
+      links[j].classList.add("on");
+    }
+  }
+  window.scrollTo(0, 0);
+}
+
+window.addEventListener("hashchange", showPage);
+showPage();
+
+document.getElementById("f").addEventListener("submit", function (ev) {
+  ev.preventDefault();
+  document.getElementById("ok").textContent =
+    "Thank you, " + document.getElementById("n").value + ". Your message was sent.";
+  this.reset();
+});
+</script>
+
+</body>
+</html>
